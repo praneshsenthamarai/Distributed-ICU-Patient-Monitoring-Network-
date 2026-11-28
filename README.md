@@ -183,11 +183,8 @@ Actual values depend on the sensors, analog front-end, calibration, wiring and f
 
 ## Author
 
-**Your Name:** Add your name here  
+**Your Name:** Pranesh P  
 **Project:** Patient Health Monitoring and Data Storage System  
 **Platform:** LPC2129 – ARM7TDMI  
 **IDE:** Keil µVision
 
-## License
-
-Add a license before making this repository public. If you do not intend to grant reuse permissions, you can leave the repository without a license.
